@@ -5,7 +5,7 @@
 
 * **Scythe** – 2016 `Postapo/Strategy`
 
-* **Terraforming Mars** – 2016 `Sci-Fi/Strategy`
+* **Terraforming Mars / Mars Terraformace** – 2016 `Sci-Fi/Strategy`
 
 * **Star Realms** - 2014 `Sci-Fi/Card game`
 
@@ -17,11 +17,17 @@
 
 * **Black mirror / Posel smrti** – 2003 `Adventure`
 
+* **Gates of Skeldal: The Fifth Disciple / Brány Skeldalu: Pátýučedník** - 2002 `RPG/Adventure`
+
 * **Gothic I** - 2001 `Action/RPG`
 
 * **Severance: Blade of Darkness** - 2001 `RPG/Adventure`
 
 * **Gates of Skeldal / Brány Skeldalu** – 1998 `RPG`
+
+* **Return to Krondor** - 1998 `RPG`
+
+* **Realms of Arkania 3 - Shadows over Riva** - 1997 `RPG`
 
 * **Diablo I** – 1997 `RPG`
 

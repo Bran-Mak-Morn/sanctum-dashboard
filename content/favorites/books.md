@@ -82,6 +82,8 @@
 
 * **Robert Paul "Tad" Williams** *1957 `FANTASY` <br>The Dragonbone Chair, Stone of Farewell, To Green Angel Tower
 
+* **Frank Schätzing** *1957 `SCIENCE/TECHNOTHRILLER` <br>The Swarm/Vzpoura oceánů, Death and the Devil/Satan a smrt, News From an Unknown Universe/Zprávy z hlubin - Odhalená tajemství oceánů
+
 * **Nick Cave** *1957 `MACABRE/GOTH/DARK` <br>And the Ass Saw the Angel, The Death of Bunny Munro
 
 * **Daniel Gilbert** *1957 `SOCIOLOGY/PSYCHOLOGY` <b>Stumbling on Happiness/Škobrtnout o štěstí
@@ -153,6 +155,8 @@
 * **David Morrell** *1943 `THRILLER/MILITARY` <br>Rambo series, The Abelard Sanction series, Thomas De Quincey series, Fifth Profession, Orange is For Anguish - Blue for Insanity ..
 
 * **Václav Smil** *1943 `SCIENCE` <br>Numbers Don't Lie: 71 Things You Need To Know About The World/Čísla nelžou
+
+* **Joe Haldeman** *1943 `SCI-FI` <br>The Forever War
 
 * **Michael Crichton** *1942 `TECHNO-THRILLER/HISTORY/SCIENCE` <br>The Andromeda Strain, The Terminal Man, Eaters of the Dead, Timeline, Sphere, Rising Sun, Prey, State of Fear ..
 

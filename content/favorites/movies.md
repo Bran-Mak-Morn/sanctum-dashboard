@@ -48,6 +48,10 @@
 
 * **300 / 300 Bitva u Thermopyl** - 2006 `War/History`
 
+* **Kunsten å tenke negativt / Negative Thinking Course / Kurz negativního myšlení** - 2006 `Dark Comedy`
+
+* **V for Vendetta** - 2005 `Postapo/Thriller`
+
 * **Sin City** - 2005 `Action/Thriller`
 
 * **Constantine** - 2005 `Mystery/Horror`
@@ -94,7 +98,7 @@
 
 * **Cast Away / Trosečník** - 2000 `Survival`
 
-* **What Women Want** - 2000 `Comedy`
+* **What Women Want / Po čem ženy touží** - 2000 `Comedy`
 
 * **The Green Mile** - 1999 `Thriller/Drama`
 
@@ -195,6 +199,8 @@
 * **Lightning Jack** - 1994 `Western/Comedy`
 
 * **The Crow** - 1994 `Goth/Thriller`
+
+* **Wolf** - 1994 `Drama/Horror`
 
 * **Bounty Tracker** - 1993 `Thriller/Action`
 
@@ -312,6 +318,8 @@
 
 * **Shogun's Shadow / Šogunův následník** - 1989 `Kung-fu`
 
+* **Ghostbusters II** - 1989 `Adventure/Comedy`
+
 * **Batman** - 1989 `Goth/Thriller`
 
 * **They live** - 1988 `Postapo`
@@ -404,6 +412,8 @@
 
 * **The Natural / Přirozený talent** - 1984 `Drama`
 
+* **Ghostbusters** - 1984 `Adventure/Comedy`
+
 * **How Poets Lose Illusions / Jak básníci přicházejí o iluze** - 1984 `Comedy`
 
 * **Aces Go Places 2 / Bláznivé poslání** - 1983 `Action/Comedy`
@@ -431,6 +441,8 @@
 * **The Cannonball Run** - 1981 `Action/Comedy`
 
 * **Cutting It Short / Postřižiny** - 1980 `Comedy`
+
+* **Shining / Osvícení** - 1980 `Drama/Horror`
 
 * **Brubaker** - 1980 `Drama/Thriller`
 
@@ -607,9 +619,9 @@
 
 * **Covington Cross** - 1992 `History/Adventure`
 
-* **Renegade** - 1992 `Crime/Thriller`
+* **Renegade / Odpadlík** - 1992 `Crime/Thriller`
 
-* **Tropical Heat** - 1991 `Crime/Sitcom`
+* **Tropical Heat / Vražedné pobřeží** - 1991 `Crime/Sitcom`
 
 * **Home Improvement** - 1991 `Sitcom`
 
@@ -622,6 +634,8 @@
 * **The Wonder Years** - 1988 `Sitcom`
 
 * **Circuss Humberto / Cirkus Humberto** - 1988 `History/Drama`
+
+* **Teenage Mutant Ninja Turtles** - 1987 `Action/Sci-Fi`
 
 * **Star Trek: The Next Generation** - 1987 `Sci-Fi`
 
@@ -680,5 +694,3 @@
 * **Sherlock Holmes** - 1964 `Crime`
 
 * **The Addams Family** - 1964 `Sitcom`
-
-

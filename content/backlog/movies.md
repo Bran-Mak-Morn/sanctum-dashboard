@@ -2,13 +2,11 @@
 
 * **Warmachine** – 2026 `Sci-Fi`
 
-* **Amateur** - 2025 `Thriller`
-
 * **Triangle of sadness** - 2022 `Comedy/Drama`
 
-* **DRSNÝ SPASITEL / Tough Redeemer** - 2019
-
 * **T2 Trainspotting** - 2017 `Drama`
+
+* **HyperNormalisation** - 2016 `Documentary`
 
 * **The Hangover Part III** 2013 `Comedy`
 
