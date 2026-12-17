@@ -20,6 +20,8 @@
 
 * **Edge of Tomorrow** - 2014 `Action/Sci-Fi`
 
+* **John Wick** - 2014 `Action/Thriller`
+
 * **We're the Millers / Millerovi na tripu** - 2013 `Comedy`
 
 * **Gravity** - 2013 `Sci-fi`
@@ -40,6 +42,8 @@
 
 * **Solomon Kane** - 2009 `Fantasy/Adventure`
 
+* **A Man and His Dog / Muž a jeho pes** - 2008 `Drama`
+
 * **Rambo IV** - 2008 `Action/Thriller`
 
 * **Ong-Bak 2** - 2008 `Action/Fight`
@@ -57,6 +61,8 @@
 * **Constantine** - 2005 `Mystery/Horror`
 
 * **Hostel** - 2005 `Horror`
+
+* **Lord of War** - 2005 `Crime/Thriller`
 
 * **Ring of the Nibelungs** - 2004 `Fantasy/Adventure`
 
@@ -98,6 +104,8 @@
 
 * **Cast Away / Trosečník** - 2000 `Survival`
 
+* **Shanghai Noon / Tenkrát na východě** - 2000 `Adventure/Comedy`
+
 * **What Women Want / Po čem ženy touží** - 2000 `Comedy`
 
 * **The Green Mile** - 1999 `Thriller/Drama`
@@ -120,6 +128,8 @@
 
 * **Payback** - 1999 `Action/Thriller`
 
+* **8MM** - 1999 `Crime/Thriller`
+
 * **The Mask of Zorro** - 1998 `Comedy/History`
 
 * **Ronin** - 1998 `Drama/Thriller`
@@ -136,6 +146,8 @@
 
 * **Lethal Weapon 4** - 1998 `Action/Thriller`
 
+* **The Devil's Advocate / Ďáblův advokát** - 1997 `Drama/Thriller`
+
 * **The Fifth Element** - 1997 `Action/Sci-Fi`
 
 * **Knockin' on Heaven's Door** - 1997 `Drama/Comedy`
@@ -149,6 +161,8 @@
 * **Conspiracy Theory** - 1997 `Action/Thriller`
 
 * **Starship Troopers** - 1997 `War/Sci-fi`
+
+* **Con Air** - 1997 `Action/Thriller`
 
 * **Broken Arrow** - 1996 `Action/Thriller`
 
@@ -164,6 +178,10 @@
 
 * **Qin song / Stín imperátora** - 1996 `Drama/History`
 
+* **The Rock / Skála** - 1996 `Action/Thriller`
+
+* **Johnny Mnemonic** - 1995 `Sci-fi/Thriller`
+
 * **Rob Roy** - 1995 `History/Drama`
 
 * **Desperado** - 1995 `Action/Comedy`
@@ -177,6 +195,10 @@
 * **Jumanji** - 1995 `Adventure`
 
 * **Die Hard 3** - 1995 `Thriller/Action`
+
+* **Rumble in the Bronx / Rachot v Bronxu** - 1995 `Thriller/Action`
+
+* **Speed / Nebezpečná rychlost** - 1994 `Thriller/Action`
 
 * **The Shawshank Redemption** - 1994 `Drama/Thriller`
 
@@ -264,6 +286,10 @@
 
 * **Lionheart** - 1991 `Thriller/Action`
 
+* **Armour of God 2 / Božská relikvie 2** - 1991 `Adventure/Kung-fu`
+
+* **The Naked Gun 2½ / Bláznivá střela 2½** - 1991 `Comedy`
+
 * **Fried Green Tomatoes / Smažená zelená rajčata** - 1991 `Comedy/Drama`
 
 * **Marked for Death / Muž s cejchem smrti** - 1990 `Thriller/Action`
@@ -340,7 +366,7 @@
 
 * **Crocodile Dundee 2** - 1988 `Adventure/Comedy`
 
-* **Dangerous Liaisons** - 1988 `Romance/History`
+* **Dangerous Liaisons / Nebezpečné známosti** - 1988 `Romance/History`
 
 * **How Poets Enjoy Life / Jak básníkům chutná život** - 1988 `Comedy`
 
@@ -366,6 +392,8 @@
 
 * **Steel Dawn** - 1987 `Postapo`
 
+* **The Loner / Samotář** - 1987 `Thriller`
+
 * **Legend of the Golden Pearl / Legenda o zlaté perle** - 1987 `Adventure/Sci-fi`
 
 * **The Color of Money** - 1986 `Drama`
@@ -384,6 +412,8 @@
 
 * **Tian guo en chou / Zrada a pomsta** - 1986 `Kung-fu`
 
+* **Armour of God / Božská relikvie** - 1986 `Adventure/Kung-fu`
+
 * **Ladyhawke** - 1985 `Adventure/Fantasy`
 
 * **Flesh and Blood** - 1985 `Adventure/History`
@@ -393,6 +423,8 @@
 * **Pale Rider** - 1985 `Western`
 
 * **The Jewel of the Nile** - 1985 `Adventure/Comedy`
+
+* **Hold-Up / Bezva finta** - 1985 `Crime/Comedy`
 
 * **Sex mission / Sexmise** - 1984 `Sci-fi/Comedy`
 
@@ -416,6 +448,10 @@
 
 * **How Poets Lose Illusions / Jak básníci přicházejí o iluze** - 1984 `Comedy`
 
+* **The Greedy-Guts / Mrchožrouti** - 1984 `War/Comedy`
+
+* **Happy Easter / Veselé Velikonoce** - 1984 `Comedy`
+
 * **Aces Go Places 2 / Bláznivé poslání** - 1983 `Action/Comedy`
 
 * **Trading Places / Záměna** - 1983 `Comedy`
@@ -432,6 +468,8 @@
 
 * **The Man from Snowy River** - 1982 `Drama/Western`
 
+* **The Naked Gun / Bláznivá střela** - 1982 `Comedy`
+
 * **Le Gendarme et les gendarmettes / Četník a četnice** - 1982 `Comedy`
 
 * **Blow Out / Výstřel** - 1981 `Drama/Thriller`
@@ -439,6 +477,8 @@
 * **Le Professionnel / Profesionál** - 1981 `Action/Thriller`
 
 * **The Cannonball Run** - 1981 `Action/Comedy`
+
+* **Le Professionnel / Profesionál** - 1981 `Drama/Thriller`
 
 * **Cutting It Short / Postřižiny** - 1980 `Comedy`
 
@@ -450,11 +490,19 @@
 
 * **The Final Countdown / Tajemná záře nad Pacifikem** - 1980 `Adventure/Sci-fi`
 
+* **Airplane / Připoutejte se prosím** - 1980 `Comedy`
+
 * **Le Gendarme et les extra-terrestres / Četník a mimozemšťané** - 1979 `Comedy`
 
 * **The Electric Horseman** - 1979 `Romance/Comedy`
 
+* **Cop or Hood / Policajt nebo rošťák** - 1979 `Action/Comedy`
+
 * **Grease** - 1978 `Romance/Comedy`
+
+* **Snake in Eagle's Shadow / Škola hada** - 1978 `Kung-fu`
+
+* **Drunken Master / Mistrův syn** - 1978 `Kung-fu`
 
 * **La Zizanie / Jeden hot a druhý čehý** - 1978 `Comedy`
 
@@ -464,7 +512,11 @@
 
 * **Saturday Night Fever** - 1977 `Romance`
 
+* **Animal / Zvíře** - 1976 `Adventure/Comedy`
+
 * **L'Aile ou la cuisse / Křidýlko nebo stehýnko** - 1976 `Comedy`
+
+* **The Hunter Will Get You / Lovec hlav** - 1976 `Crime/Thriller`
 
 * **All the President's Men** - 1975 `Drama/Thriller`
 
@@ -488,6 +540,8 @@
 
 * **Three Wishes for Cinderella / Tři oříšky pro Popelku** - 1973 `Fairytale`
 
+* **The Man from Acapulco / Muž z Acapulca** - 1973 `Action/Adventure`
+
 * **Deliverance** - 1972 `Survival/Thriller`
 
 * **Jeremiah Johnson** - 1972 `Western/Survival`
@@ -497,6 +551,8 @@
 * **La Folie des grandeurs / Pošetilost mocných** - 1971 `Comedy/History`
 
 * **Trinity Is Still My Name / Malý unavený Joe** - 1971 `Western/Comedy`
+
+* **The Married Couple of the Year Two / Manželé z roku II** - 1971 `Romance/Adventure`
 
 * **Catch-22 / Hlava XXII** - 1970 `Comedy/Military`
 
@@ -513,6 +569,8 @@
 * **Cinderella / Popelka** - 1969 `Fairytale`
 
 * **Butch Cassidy and Sundance Kid** - 1969 `Western/Drama`
+
+* **The brain / Velký šéf** - 1969 `Action/Adventure` 
 
 * **Once Upon a Time in the West** - 1968 `Western/Drama`
 
@@ -542,6 +600,8 @@
 
 * **Winnetou III / Vinnetou - Poslední výstřel** - 1965 `Western/Adventure`
 
+* **Tribulations of a Chinaman in China / Muž z Hongkongu** - 1965 `Action/Adventure` 
+
 * **A Fistful of Dollars** - 1964 `Western`
 
 * **The Black Tulip** - 1964 `History/Adventure`
@@ -550,6 +610,8 @@
 
 * **Le Gendarme de Saint-Tropez / Četník ze Saint-Tropez** - 1964 `Comedy/Adventure` 
 
+* **That Man from Rio / Muž z Ria** - 1964 `Action/Adventure` 
+
 * **Winnetou II / Vinnetou - Rudý gentleman** -- 1964`Western/Adventure` 
 
 * **Winnetou I / Vinnetou** - 1963 `Western/Adventure` 
@@ -557,6 +619,8 @@
 * **Der Schatz im Silbersee / Poklad na Stříbrném jezeře** - 1962 `Western/Adventure` 
 
 * **Lawrence of Arabia** - 1962 `War/Adventure` 
+
+* **Cartouche** - 1962 `History/Adventure`
 
 * **Duel of the Titans/Romulus a Remus** - 1961 `History/Adventure`
 
